@@ -10,7 +10,7 @@ I'm a fourth-year Software Engineering student at **Jordan University of Science
 
 ### [Course registration](https://github.com/MaanHarahsheh/java-client-server) · Java and MySQL
 
-Laith Bitar and I built a registration server in four stages, from TCP sockets to concurrent HTTP requests. When we tested two simultaneous requests for the same enrollment, one succeeded and the other returned `409 Conflict`.
+A registration server in four stages, from TCP sockets to concurrent HTTP requests. When we tested two simultaneous requests for the same enrollment, one succeeded and the other returned `409 Conflict`.
 
 ### [Game development](https://github.com/MaanHarahsheh/game-development-projects) · C++ and SDL3
 
